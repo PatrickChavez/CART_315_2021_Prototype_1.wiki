@@ -1,6 +1,7 @@
 **# Welcome to the CART_315_2021_Prototype_1 wiki!**
 
 **# Design Question**
+
 How tempting is it to take a shortcut in order to beat a level in a platformer?
 
 **# Playtester Questions**
